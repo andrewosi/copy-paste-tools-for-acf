@@ -1,0 +1,67 @@
+# Copyright (C) 2025 Andrew Isakov and Brat
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Copy Paste Tools for Advanced Custom Fields 1.2.0\n"
+"Report-Msgid-Bugs-To: https://github.com/andrewosi/copy-paste-tools-for-acf\n"
+"Last-Translator: Andrew Isakov\n"
+"Language-Team: LANGUAGE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-10-16 12:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.8.1\n"
+"X-Domain: copy-paste-tools-for-acf\n"
+
+#: copy-paste-tools-for-acf.php:104
+msgid "Copy (Full)"
+msgstr ""
+
+#: copy-paste-tools-for-acf.php:105
+msgid "Copy (Partial)"
+msgstr ""
+
+#: copy-paste-tools-for-acf.php:106
+msgid "Paste"
+msgstr ""
+
+#: copy-paste-tools-for-acf.php:107
+msgid "Clear"
+msgstr ""
+
+#: copy-paste-tools-for-acf.php:108
+msgid "Block copied (full copy)."
+msgstr ""
+
+#: copy-paste-tools-for-acf.php:109
+msgid "Block copied (without media)."
+msgstr ""
+
+#: copy-paste-tools-for-acf.php:110
+msgid "Buffer is empty or has invalid format."
+msgstr ""
+
+#: copy-paste-tools-for-acf.php:111
+msgid "Cannot paste:"
+msgstr ""
+
+#: copy-paste-tools-for-acf.php:112
+msgid "Paste copied values to existing fields (without replacement)?"
+msgstr ""
+
+#: copy-paste-tools-for-acf.php:113
+msgid "Paste completed!"
+msgstr ""
+
+#: copy-paste-tools-for-acf.php:114
+msgid "Are you sure?"
+msgstr ""
+
+#: copy-paste-tools-for-acf.php:115
+msgid "Delete"
+msgstr ""
+
+#: copy-paste-tools-for-acf.php:116
+msgid "Cancel"
+msgstr ""

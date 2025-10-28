@@ -1,0 +1,10 @@
+.cp-tools-for-acf-toolbar{ display:inline-flex; gap:6px; margin-left:8px; vertical-align:middle; }
+.cp-tools-for-acf-toolbar .button{ width:26px; height:26px; padding:0; display:inline-flex; align-items:center; justify-content:center; }
+.cp-tools-for-acf-toolbar .cp-copy-full:before{ content:"📋"; }
+.cp-tools-for-acf-toolbar .cp-copy-partial:before{ content:"📄"; }
+.cp-tools-for-acf-toolbar .cp-paste:before{ content:"📥"; }
+.cp-tools-for-acf-toolbar .cp-clear:before{ content:"🧹"; }
+.cp-tools-for-acf-toolbar .button.disabled{ opacity:0.5; cursor:not-allowed; }
+.cp-tools-for-acf-toolbar .button.disabled:before{ filter:grayscale(100%); }
+.button.button-small.cp-clear{margin-right:5px;}
+
